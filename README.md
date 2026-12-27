@@ -1,12 +1,17 @@
-# DHCP-NETWORK-PROJECT
-Cisco Packet Tracer DHCP Server Configuration and Practical Documentation.
-DHCP Network Project
+# DHCP Network Project
 
-Project Overview
+> Cisco Packet Tracer DHCP server configuration and practical documentation.
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Topic](https://img.shields.io/badge/Topic-DHCP-0A66C2?style=flat-square)
+
+📄 **[Read the full practical documentation (PDF)](Computer_Lab_DHCP_Project_Documentation.pdf)**
+
+## Project Overview
 
 This project demonstrates Dynamic Host Configuration Protocol (DHCP) configuration using Cisco Packet Tracer.
 
-Objectives
+## Objectives
 
 - Understand DHCP networking.
 - Configure a DHCP server.
@@ -14,14 +19,14 @@ Objectives
 - Configure network devices.
 - Test communication between devices.
 
-Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 - PCs
 - Switch
 - Server
 
-Practical Tasks
+## Practical Tasks
 
 1. Create a network topology.
 2. Connect PCs to a switch.
@@ -31,7 +36,7 @@ Practical Tasks
 6. Assign IP addresses automatically to PCs.
 7. Test network connectivity.
 
-Key Concepts Learned
+## Key Concepts Learned
 
 - DHCP
 - Automatic IP Address Assignment
@@ -40,12 +45,11 @@ Key Concepts Learned
 - DNS Configuration
 - Network Connectivity Testing
 
-Learning Outcome
+## Learning Outcome
 
 Learned how DHCP automatically assigns IP addresses to devices and simplifies network configuration.
 
-Author
+## Author
 
-Ubaid ur Raza
-
-Cyber Security Student | Networking & Cybersecurity Learner
+**Ubaid Ur Raza** · Cyber Security Student | Networking & Cybersecurity Learner
+[GitHub profile](https://github.com/ubaidcyber-cmd)
